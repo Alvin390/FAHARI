@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1009032998637",
+    "project_id": "fahari-8e828",
+    "storage_bucket": "fahari-8e828.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1009032998637:android:e1fbe72e6441adf05d66e4",
+        "android_client_info": {
+          "package_name": "com.plugpoint.fahari"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCh3ZzfxN9-oDXiHbFOIiHvbhVfCGnDOFY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
